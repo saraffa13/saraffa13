@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/79916245?s=400&u=f5ba3b48ffae11ccb3c1119ad8ed84c5e0f9f751&v=4" width="100%" alt="Shivam Kumar Saraffa · Full-stack engineer and AI systems developer · India · NIT Hamirpur">
+  <img src="assets/profile.png" width="100%" alt="Shivam Kumar Saraffa · Full-stack engineer and AI systems developer · India · NIT Hamirpur">
 </p>
 
 <p align="center">
